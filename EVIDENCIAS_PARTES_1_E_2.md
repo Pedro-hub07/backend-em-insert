@@ -2,9 +2,9 @@
 
 ## Identificação
 
-Nome do aluno: Pedro Henrique Gonzales Venancio
+Nome do aluno: Paulo Henrique Seleghim de Oliveira
 Turma: 3A
-Data: 14/05/2026
+Data: 18/05/2026
 
 ---
 
@@ -12,7 +12,7 @@ Data: 14/05/2026
 
 Cole abaixo o link do seu repositório:
 
-https://github.com/Pedro-hub07/backend-em-insert
+https://github.com/Paulo-Seleghim/backend-em-insert
 
 ---
 
@@ -26,8 +26,8 @@ git remote -v
 
 Cole abaixo o resultado:
 
-origin  https://github.com/Pedro-hub07/backend-em-insert.git (fetch)
-origin  https://github.com/Pedro-hub07/backend-em-insert.git (push)
+origin  https://github.com/Paulo-Seleghim/backend-em-insert.git (fetch)
+origin  https://github.com/Paulo-Seleghim/backend-em-insert.git (push)
 
 cole aqui o resultado do comando
 
